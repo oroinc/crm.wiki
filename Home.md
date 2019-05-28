@@ -1,1 +1,1 @@
-Welcome to the crm wiki!
+Welcome to the OroCRM wiki!
